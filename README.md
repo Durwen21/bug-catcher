@@ -58,4 +58,6 @@ You don't need this shop. Pick your most expensive possible mistake, break it on
 - Checks for accessibility are automatic ones plus a keyboard test. They don't replace trying it with a screen reader.
 - The shop is a test target. Don't sell anything with it.
 
+I built this with Claude Code, and the tests are how I know it works.
+
 MIT licence.
