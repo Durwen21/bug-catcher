@@ -1,0 +1,107 @@
+{
+  "tests": 19,
+  "bugs": 16,
+  "caught": 16,
+  "caughtByHappyPathAlone": 0,
+  "rows": [
+    {
+      "bug": "double-order",
+      "caughtBy": [
+        "a double click places one order",
+        "the same request arriving twice makes one order"
+      ]
+    },
+    {
+      "bug": "lost-centavo",
+      "caughtBy": [
+        "a discount is right to the centavo"
+      ]
+    },
+    {
+      "bug": "stacked-discount",
+      "caughtBy": [
+        "a discount code works once"
+      ]
+    },
+    {
+      "bug": "oversell",
+      "caughtBy": [
+        "you can't buy more than there is"
+      ]
+    },
+    {
+      "bug": "someone-elses-order",
+      "caughtBy": [
+        "a customer can't open someone else's order"
+      ]
+    },
+    {
+      "bug": "still-signed-in",
+      "caughtBy": [
+        "signing out really ends the session"
+      ]
+    },
+    {
+      "bug": "price-from-browser",
+      "caughtBy": [
+        "the shop decides the price, whatever the browser sends"
+      ]
+    },
+    {
+      "bug": "negative-quantity",
+      "caughtBy": [
+        "a quantity below zero can't lower the bill"
+      ]
+    },
+    {
+      "bug": "sorted-as-text",
+      "caughtBy": [
+        "cheapest first is really cheapest first"
+      ]
+    },
+    {
+      "bug": "wrong-day",
+      "caughtBy": [
+        "the delivery date is the day the customer chose"
+      ]
+    },
+    {
+      "bug": "note-runs-code",
+      "caughtBy": [
+        "a note is shown as text and never runs"
+      ]
+    },
+    {
+      "bug": "false-thanks",
+      "caughtBy": [
+        "you can't buy more than there is",
+        "the customer is told the order was not placed",
+        "what they typed is still there, and trying again works"
+      ]
+    },
+    {
+      "bug": "lost-form",
+      "caughtBy": [
+        "what they typed is still there, and trying again works"
+      ]
+    },
+    {
+      "bug": "unlabelled-field",
+      "caughtBy": [
+        "the pages have no accessibility faults a machine can find"
+      ]
+    },
+    {
+      "bug": "mouse-only",
+      "caughtBy": [
+        "something can be added to the basket with only a keyboard"
+      ]
+    },
+    {
+      "bug": "cut-off-total",
+      "caughtBy": [
+        "on a phone, the total stays on the screen"
+      ]
+    }
+  ]
+}

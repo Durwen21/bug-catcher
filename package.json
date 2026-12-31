@@ -1,0 +1,23 @@
+{
+  "name": "planted-bugs",
+  "version": "0.1.0",
+  "description": "A small shop with real bugs you can switch on, and a Playwright suite that has to catch every one. Test your tests.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node app/server.ts",
+    "test": "playwright test",
+    "prove": "node prove.ts",
+    "typecheck": "tsc",
+    "capture": "node capture.ts"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
