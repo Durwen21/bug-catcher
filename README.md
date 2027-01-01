@@ -1,4 +1,6 @@
-# Planted bugs
+# Huli Ka!
+
+*Huli ka!* is Filipino for "caught you!"
 
 A small shop with 16 real-world faults you can switch on, and a test suite that has to catch every one.
 
