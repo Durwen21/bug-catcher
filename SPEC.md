@@ -1,4 +1,4 @@
-# Spec: Huli Ka! (V1)
+# Spec: Bug Catcher (V1)
 
 ## Objective
 Show that a test suite is worth what it catches, not how many tests it has or how green it is.

@@ -12,7 +12,7 @@ export async function board(rows: Row[], tests: number): Promise<string> {
   const happy = rows.filter((r) => r.caughtBy.some((t) => t.startsWith("@happy"))).length;
   const shot = (bug: string, state: "working" | "broken") => `<figure class="${state}"><img src="bugs/${bug}-${state}.jpg" width="390" height="660" loading="lazy" alt="${esc(BUGS[bug as keyof typeof BUGS].title)}: the shop ${state === "working" ? "working properly" : "with the bug on"}"><figcaption>${state === "working" ? "Working" : "With the bug"}</figcaption></figure>`;
   const card = ({ bug, caughtBy }: Row) => `<li><div class="pair">${shot(bug, "working")}${shot(bug, "broken")}</div><h2>${esc(BUGS[bug].title)}</h2><p>${esc(BUGS[bug].cost)}</p>${caughtBy.length ? `<p class="by">Caught by the test \u201c${esc(caughtBy[0].replace("@happy ", ""))}\u201d${caughtBy.length > 1 ? ` and ${caughtBy.length - 1} more` : ""}</p>` : `<p class="by missed">Nothing caught this one</p>`}</li>`;
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Huli Ka! ${caught} of ${rows.length} caught</title><style>
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bug Catcher: ${caught} of ${rows.length} caught</title><style>
 @font-face{font-family:Inter;src:url(data:font/woff2;base64,${font}) format("woff2");font-weight:100 900}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#1d1d1f,#f5f5f7);--soft:light-dark(#66666b,#a1a1a6);--calm:light-dark(#e8e8ed,#2c2c2e);--hot:#c23d08}
 *{box-sizing:border-box}h1,h2,p,ul,figure{margin:0;padding:0}ul{list-style:none}

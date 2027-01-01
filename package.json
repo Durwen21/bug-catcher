@@ -1,5 +1,5 @@
 {
-  "name": "huli-ka",
+  "name": "bug-catcher",
   "version": "0.1.0",
   "description": "A small shop with real bugs you can switch on, and a Playwright suite that has to catch every one. Test your tests.",
   "license": "MIT",

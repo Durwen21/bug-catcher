@@ -1,6 +1,4 @@
-# Huli Ka!
-
-*Huli ka!* is Filipino for "caught you!"
+# Bug Catcher
 
 A small shop with 16 real-world faults you can switch on, and a test suite that has to catch every one.
 
@@ -60,6 +58,7 @@ You don't need this shop. Pick your most expensive possible mistake, break it on
 - Checks for accessibility are automatic ones plus a keyboard test. They don't replace trying it with a screen reader.
 - The shop is a test target. Don't sell anything with it.
 
-I built this with Claude Code, and the tests are how I know it works.
+Built with: <a href="https://claude.com/claude-code"><img src="docs/logos/claude.png" height="24" align="middle" alt="Claude Code" title="Claude Code"></a><br>
+Tested with: <a href="https://playwright.dev"><img src="docs/logos/playwright.png" height="24" align="middle" alt="Playwright" title="Playwright"></a>
 
 MIT licence.
